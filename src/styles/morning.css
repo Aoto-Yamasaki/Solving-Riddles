@@ -1,0 +1,27 @@
+:root[data-mode="morning"] {
+  color-scheme: light;
+  --bg: #f6f2eb;
+  --bg-soft: #fffdf8;
+  --surface: #fffaf1;
+  --surface-strong: #ffffff;
+  --text: #221f1a;
+  --muted: #6f685d;
+  --line: #ddd2c1;
+  --line-strong: #b69c75;
+  --accent: #ad7f3b;
+  --accent-strong: #5c421f;
+  --accent-soft: #f1e6d6;
+  --success: #2d745d;
+  --warning: #ad7f3b;
+  --shadow: 0 18px 48px rgb(98 75 45 / 13%);
+  --shadow-soft: 0 1px 0 rgb(255 255 255 / 65%) inset;
+  --hero-image: url("/assets/puzzle-morning-hero.png");
+  --target-hero-image: url("/assets/puzzle-night-hero.png");
+  --page-scrim: linear-gradient(180deg, rgb(255 255 255 / 12%), var(--bg) 70%);
+  --hero-scrim:
+    linear-gradient(90deg, rgb(255 255 255 / 86%), rgb(255 255 255 / 38%) 54%, rgb(255 255 255 / 8%)),
+    linear-gradient(180deg, rgb(255 255 255 / 10%), rgb(246 242 235 / 84%));
+  --trace-scrim:
+    linear-gradient(90deg, rgb(0 0 0 / 72%), rgb(0 0 0 / 20%) 58%, rgb(0 0 0 / 0%)),
+    linear-gradient(180deg, rgb(0 0 0 / 10%), rgb(0 0 0 / 54%));
+}
