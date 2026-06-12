@@ -200,6 +200,30 @@ h2 {
   line-height: 1.8;
 }
 
+.access-gate-panel {
+  display: grid;
+  min-height: min(58vh, 420px);
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  border-radius: var(--radius);
+  padding: clamp(28px, 7vw, 64px);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-strong) 78%, transparent), color-mix(in srgb, var(--surface) 88%, transparent)),
+    color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow: var(--shadow), var(--shadow-soft);
+  backdrop-filter: blur(10px);
+}
+
+.access-gate-panel p {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(1.05rem, 3.5vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.8;
+  text-align: center;
+}
+
 .puzzle-card {
   padding: 18px;
 }

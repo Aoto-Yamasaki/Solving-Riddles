@@ -19,9 +19,12 @@ VITE_GOOGLE_FORM_ENTRY_NAME="entry.xxxxxxxxx"
 VITE_GOOGLE_FORM_ENTRY_GRADE="entry.xxxxxxxxx"
 VITE_GOOGLE_FORM_ENTRY_PART="entry.xxxxxxxxx"
 VITE_GOOGLE_FORM_ENTRY_THOUGHT="entry.xxxxxxxxx"
+VITE_SITE_ACCESS_TOKEN="random-secret-token"
 ```
 
 `entry.xxxxxxxxx` はGoogleフォームのプレビュー画面HTMLから各質問項目に対応する値を確認してください。
+
+公開URLに `?access=VITE_SITE_ACCESS_TOKENの値` を付けるとサイト本体に入れます。QRコードにはそのURLを入れてください。
 
 ## 注意
 

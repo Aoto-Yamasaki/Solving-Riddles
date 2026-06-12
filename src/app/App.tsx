@@ -12,6 +12,7 @@ import { KeyboardPuzzle } from "../puzzles/KeyboardPuzzle";
 import { MapReuseInstruction } from "../puzzles/MapReuseInstruction";
 import { FinalMusicPuzzle } from "../puzzles/FinalMusicPuzzle";
 import { clearFinalSubmission } from "../components/FinalSubmissionForm";
+import { hasSiteAccess } from "./accessGate";
 
 const resetKeySequence = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"];
 
@@ -24,6 +25,7 @@ type PuzzleTab = {
 };
 
 export function App() {
+  const [accessGranted] = useState(() => hasSiteAccess());
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress());
   const [activePuzzleId, setActivePuzzleId] = useState("q1");
   const [transitionFlash, setTransitionFlash] = useState(false);
@@ -177,6 +179,19 @@ export function App() {
     }
     previousPuzzleCount.current = puzzleTabs.length;
   }, [activePuzzleId, puzzleTabs]);
+
+  if (!accessGranted) {
+    document.documentElement.dataset.mode = "morning";
+    return (
+      <div className="app-shell morning">
+        <main className="main-flow">
+          <section className="access-gate-panel">
+            <p>このサイトは、配布されたQRコードまたは専用リンクからアクセスしてください。</p>
+          </section>
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className={`app-shell ${progress.siteMode} ${transitionFlash ? "transition-flash" : ""}`}>

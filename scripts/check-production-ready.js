@@ -21,7 +21,8 @@ const requiredGoogleFormEnv = [
   "VITE_GOOGLE_FORM_ENTRY_NAME",
   "VITE_GOOGLE_FORM_ENTRY_GRADE",
   "VITE_GOOGLE_FORM_ENTRY_PART",
-  "VITE_GOOGLE_FORM_ENTRY_THOUGHT"
+  "VITE_GOOGLE_FORM_ENTRY_THOUGHT",
+  "VITE_SITE_ACCESS_TOKEN"
 ];
 const braille = fs.readFileSync(new URL("../src/config/braillePuzzle.ts", import.meta.url), "utf8");
 

@@ -28,6 +28,7 @@ async function answer(label: string, value: string) {
 describe("App flow", () => {
   beforeEach(() => {
     installMemoryStorage();
+    window.history.replaceState(null, "", `/?access=${import.meta.env.VITE_SITE_ACCESS_TOKEN ?? ""}`);
     vi.spyOn(window, "confirm").mockReturnValue(true);
   });
 
